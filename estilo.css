@@ -1,0 +1,151 @@
+/* Configuracoes gerais e reset de margens */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+/* Definicao da paleta de cores do projeto */
+:root {
+    --cor-primaria: #2c3e50;
+    --cor-secundaria: #3498db;
+    --cor-hover: #2980b9;
+    --cor-fundo: #f9f9f9;
+    --cor-texto: #333;
+    --cor-branca: #ffffff;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.8;
+}
+
+/* Menu fixo no topo conforme requisitos do trabalho */
+header {
+    background-color: var(--cor-primaria);
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Alinhamento dos itens do menu com Flexbox */
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: var(--cor-branca);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--cor-secundaria);
+}
+
+/* Espacamento do conteudo principal para nao sumir sob o header */
+main {
+    margin-top: 100px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 20px 50px 20px;
+}
+
+/* Estilizacao dos blocos de cada secao */
+section {
+    background: var(--cor-branca);
+    margin-bottom: 30px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: var(--cor-primaria);
+    margin-bottom: 10px;
+    border-bottom: 4px solid var(--cor-secundaria);
+    display: inline-block;
+}
+
+h2 {
+    color: var(--cor-primaria);
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+/* Detalhes visuais para a listagem de projetos e cursos */
+.item-formacao, .projeto {
+    margin-bottom: 20px;
+    padding-left: 15px;
+    border-left: 3px solid var(--cor-secundaria);
+}
+
+/* Ajustes dos campos do formulario de contato */
+form {
+    display: grid;
+    gap: 15px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+/* Estilo do botao de envio */
+button {
+    background-color: var(--cor-secundaria);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+}
+
+button:hover {
+    background-color: var(--cor-hover);
+    transform: translateY(-2px);
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: var(--cor-primaria);
+    color: white;
+    margin-top: 50px;
+}
+
+/* Media query para tornar o layout responsivo em telas menores */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+    nav ul li {
+        margin: 10px 0;
+    }
+}
